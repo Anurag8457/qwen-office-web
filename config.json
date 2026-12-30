@@ -1,0 +1,7 @@
+{
+  "title": "Qwen Assistant",
+  "host": "127.0.0.1",
+  "port": 8080,
+  "ollama_url": "http://127.0.0.1:11434",
+  "default_model": ""
+}
